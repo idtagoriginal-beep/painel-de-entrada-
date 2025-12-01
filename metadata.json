@@ -1,0 +1,5 @@
+{
+  "name": "TrioAuth - Unified Login System",
+  "description": "A comprehensive, secure login interface for Restaurants, Employees, and Clients using Supabase authentication patterns and Tailwind CSS.",
+  "requestFramePermissions": []
+}
